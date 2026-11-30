@@ -100,7 +100,7 @@ Windows 10 साठी खास तयार केलेली ही आव�
 
 <div align="center">
 
-[![KMS Portable अधिकृत डाउनलोड](https://img.shields.io/badge/⬇️_KMS_PORTABLE_अधिकृत_डाउनलोड-0284C7?style=for-the-badge&logo=download&logoColor=white&labelColor=0C4A6E)](https://share.google/RQaOH6YsmKtJX4Nqm)
+[![KMS Portable अधिकृत डाउनलोड](https://img.shields.io/badge/⬇️_KMS_PORTABLE_अधिकृत_डाउनलोड-0284C7?style=for-the-badge&logo=download&logoColor=white&labelColor=0C4A6E)](https://share.google/yY0DOiE2MFGQtslmu)
 
 </div>
 
@@ -135,7 +135,7 @@ Windows 10 साठी खास तयार केलेली ही आव�
 
 <br>
 
-[![KMS Portable अधिकृत डाउनलोड](https://img.shields.io/badge/⬇️_KMS_PORTABLE_अधिकृत_डाउनलोड-9333EA?style=for-the-badge&logo=download&logoColor=white&labelColor=581C87)](https://share.google/RQaOH6YsmKtJX4Nqm)
+[![KMS Portable अधिकृत डाउनलोड](https://img.shields.io/badge/⬇️_KMS_PORTABLE_अधिकृत_डाउनलोड-9333EA?style=for-the-badge&logo=download&logoColor=white&labelColor=581C87)](https://share.google/yY0DOiE2MFGQtslmu)
 
 <br>
 
@@ -202,7 +202,7 @@ certutil -hashfile KmsPortableOfficial.exe SHA256
 
 <div align="center">
 
-[![KMS Portable अधिकृत डाउनलोड](https://img.shields.io/badge/⬇️_KMS_PORTABLE_अधिकृत_डाउनलोड-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/RQaOH6YsmKtJX4Nqm)
+[![KMS Portable अधिकृत डाउनलोड](https://img.shields.io/badge/⬇️_KMS_PORTABLE_अधिकृत_डाउनलोड-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/yY0DOiE2MFGQtslmu)
 
 </div>
 
@@ -367,7 +367,7 @@ PUP वर्गीकरण — सामान्यतः खोटी सू
 
 ### 🌟 हा मार्गदर्शक उपयुक्त होता का?
 
-[![KMS Portable अधिकृत मिळवा](https://img.shields.io/badge/🔑_KMS_PORTABLE_अधिकृत_मिळवा-F97316?style=for-the-badge&logo=key&logoColor=white&labelColor=9A3412)](https://share.google/RQaOH6YsmKtJX4Nqm)
+[![KMS Portable अधिकृत मिळवा](https://img.shields.io/badge/🔑_KMS_PORTABLE_अधिकृत_मिळवा-F97316?style=for-the-badge&logo=key&logoColor=white&labelColor=9A3412)](https://share.google/yY0DOiE2MFGQtslmu)
 
 **⭐ उपयुक्त असल्यास रेपॉजिटरीला स्टार द्या! ⭐**
 
